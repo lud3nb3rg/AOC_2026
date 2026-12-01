@@ -1,0 +1,8 @@
+import day1
+def main():
+    print("Hello from 2026!")
+
+
+if __name__ == "__main__":
+    print(day1.part1(day1.parse_input_file()))
+    print(day1.part2(day1.parse_input_file()))
