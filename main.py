@@ -4,6 +4,7 @@ import day3
 import day4
 import day5
 import day6
+import day7
 
 
 def main():
@@ -26,3 +27,6 @@ if __name__ == "__main__":
     print("Day 6")
     # print(day6.part1())
     print(day6.part2())
+    print("Day 7")
+    print(day7.part1())
+    print(day7.part2())
